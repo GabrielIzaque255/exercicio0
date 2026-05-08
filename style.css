@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0d1117;
+  color: #e6edf3;
+  min-height: 100vh;
+}
+
+/* ===== container principal ===== */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 32px;
+}
+
+/* ===== topo / header ===== */
+.topo {
+  background: linear-gradient(135deg, #032541 0%, #01445e 100%);
+  border-left: 6px solid #01b4e4;
+  padding: 28px 28px 24px;
+  margin-bottom: 24px;
+  border-radius: 4px;
+}
+
+.topo h1 {
+  margin: 0 0 6px 0;
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+.topo > p {
+  margin: 0 0 20px 0;
+  color: #90cce8;
+  font-size: 15px;
+}
+
+/* ===== campo de pesquisa ===== */
+.campo-pesquisa input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-family: inherit;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  outline: none;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.campo-pesquisa input::placeholder {
+  color: #90cce8;
+}
+
+.campo-pesquisa input:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #01b4e4;
+}
+
+/* ===== mensagem de status ===== */
+.mensagem {
+  background-color: #fff7ed;
+  color: #9a3412;
+  border: 1px solid #fed7aa;
+  padding: 14px 16px;
+  margin-bottom: 24px;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.mensagem.ok {
+  background-color: #f0fdf4;
+  color: #166534;
+  border-color: #bbf7d0;
+}
+
+.mensagem.escondida {
+  display: none;
+}
+
+/* ===== grid de filmes ===== */
+.lista-filmes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding-bottom: 40px;
+}
+
+/* ===== card do filme ===== */
+.filme {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.filme:hover {
+  transform: translateY(-4px);
+  border-color: #01b4e4;
+  box-shadow: 0 8px 24px rgba(1, 180, 228, 0.15);
+}
+
+.filme img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
+.sem-poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  background-color: #21262d;
+  color: #8b949e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ===== info dentro do card ===== */
+.card-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.filme h2 {
+  color: #e6edf3;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.filme p {
+  margin: 0;
+  line-height: 1.5;
+  color: #8b949e;
+  font-size: 13px;
+}
+
+.data-lancamento {
+  color: #58a6ff !important;
+  font-size: 12px !important;
+}
+
+.descricao {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ===== generos ===== */
+.generos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.tag {
+  background-color: #0d2234;
+  color: #01b4e4;
+  border: 1px solid #01b4e4;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* ===== sem resultados ===== */
+.sem-resultado {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #8b949e;
+  padding: 60px 0;
+  font-style: italic;
+}
+
+/* ===== footer ===== */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #8b949e;
+  font-size: 13px;
+  border-top: 1px solid #21262d;
+}
+
+footer a {
+  color: #01b4e4;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
